@@ -1,0 +1,9 @@
+/build/
+/build-*/
+/cmake-build-*/
+/.venv/
+/.pytest_cache/
+/__pycache__/
+*.py[cod]
+*.whl
+/results/

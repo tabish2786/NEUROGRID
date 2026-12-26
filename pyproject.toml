@@ -1,0 +1,15 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "neurogrid"
+version = "0.1.0"
+description = "Deterministic C++20 traffic routing and signal control research engine"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[tool.scikit-build]
+wheel.packages = ["python/neurogrid"]
+cmake.define.NEUROGRID_BUILD_PYTHON = "ON"
+cmake.define.NEUROGRID_BUILD_TESTS = "OFF"
